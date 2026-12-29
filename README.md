@@ -48,8 +48,12 @@ an **Update** button appears when there is a new version, and **Install other
 version** and **Uninstall** are in the menu next to **Open**.
 
 1. Open **Settings** > **App sources** > **Add source**.
-2. Enter
-   `https://raw.githubusercontent.com/olleheugene/pc-nrfconnect-taxel-release/main/registry/source.json`
+2. Enter this URL and click **Add**:
+
+   ```
+   https://raw.githubusercontent.com/olleheugene/pc-nrfconnect-taxel-release/main/registry/source.json
+   ```
+
 3. Click **Install** at Test Assist Framework in the app list, then **Open**.
 
 The source is listed as **eugene-taxel** under **App sources**. If the launcher
