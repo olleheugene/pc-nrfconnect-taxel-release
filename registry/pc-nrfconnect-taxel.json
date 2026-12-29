@@ -1,0 +1,21 @@
+{
+    "name": "pc-nrfconnect-taxel",
+    "displayName": "Test Assist Framework",
+    "description": "Test Assist Framework for nRF Connect for Desktop - test steps as cards for Nordic nRF devices. A personal project, not an official Nordic Semiconductor tool.",
+    "iconUrl": "https://raw.githubusercontent.com/olleheugene/pc-nrfconnect-taxel-release/main/icon.svg",
+    "releaseNotesUrl": "https://raw.githubusercontent.com/olleheugene/pc-nrfconnect-taxel-release/main/Changelog.md",
+    "latestVersion": "1.4.5",
+    "versions": {
+        "1.4.5": {
+            "tarballUrl": "https://github.com/olleheugene/pc-nrfconnect-taxel-release/releases/download/v1.4.5/pc-nrfconnect-taxel-1.4.5.tgz",
+            "shasum": "84093b9d9622807dd1c63e61eb5086df6c351c31",
+            "publishTimestamp": "2026-12-29T14:41:54.164Z",
+            "nrfutilModules": {
+                "device": [
+                    "2.7.16"
+                ]
+            },
+            "nrfutilCore": "8.1.1"
+        }
+    }
+}

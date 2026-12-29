@@ -1,0 +1,7 @@
+{
+    "name": "eugene",
+    "description": "Apps of Eugene Yu",
+    "apps": [
+        "https://raw.githubusercontent.com/olleheugene/pc-nrfconnect-taxel-release/main/registry/pc-nrfconnect-taxel.json"
+    ]
+}
