@@ -8,8 +8,8 @@
     "versions": {
         "1.4.6": {
             "tarballUrl": "https://github.com/olleheugene/pc-nrfconnect-taxel-release/releases/download/v1.4.6/pc-nrfconnect-taxel-1.4.6.tgz",
-            "shasum": "2ba9296e784192df55085afeb5ca50b970fe4fdb",
-            "publishTimestamp": "2026-12-30T01:29:39.574Z",
+            "shasum": "471c901a9d442775bfe41e15b061778cc5dd5697",
+            "publishTimestamp": "2026-12-30T01:39:36.526Z",
             "nrfutilModules": {
                 "device": [
                     "2.7.16"
