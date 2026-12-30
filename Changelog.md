@@ -1,3 +1,7 @@
+## 1.4.6
+
+-   Every card in the sequence has a **▶** button that runs only that card (also a card that is turned off), once, whatever "Repeat sequence" says. The other results stay. Setup cards before it (the PPK2 config) are not run but give their settings to the card, and the Target Board's settings apply as in a full run. **Stop** in the side panel stops it.
+
 ## 1.4.5
 
 -   The packages and the source list for the launcher are published in the public repository pc-nrfconnect-taxel-release (add the source `https://raw.githubusercontent.com/olleheugene/pc-nrfconnect-taxel-release/main/registry/source.json`); this source repository stays private. The ABOUT tab links to it.
