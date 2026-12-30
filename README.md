@@ -56,7 +56,7 @@ version** and **Uninstall** are in the menu next to **Open**.
 
 3. Click **Install** at Test Assist Framework in the app list, then **Open**.
 
-The source is listed as **eugene-taxel** under **App sources**. If the launcher
+The source is listed as **taxel** under **App sources**. If the launcher
 answers "there already is a source with the name ...", a source with that name
 is already added: remove it first, or check that you did not add this one
 before.
